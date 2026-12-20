@@ -1,0 +1,6 @@
+{
+  "name": "NoBounce",
+  "description": "Decision-support prototype for ambulance crews, hospitals, and dispatchers in Mumbai. Routes patients to the nearest hospital likely to accept, not just the nearest hospital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "ghatkopar-civic",
+    "name": "Ghatkopar Civic Hospital",
+    "locality": "Ghatkopar East",
+    "lat": 19.0792,
+    "lng": 72.9015,
+    "capabilities": {
+      "ct": true,
+      "mri": false,
+      "cathLab": false,
+      "neurosurgery": true,
+      "nicu": false,
+      "traumaTeam": true,
+      "bloodBank": true,
+      "ventilators": 4
+    },
+    "live": {
+      "icuBeds": 0,
+      "ctSlotFree": false,
+      "neurologistOnCall": false,
+      "updatedAt": "2026-12-20T17:52:00+05:30",
+      "source": "static"
+    },
+    "history": {
+      "acceptRateByCondition": {
+        "stroke": 0.56,
+        "stemi": 0.48,
+        "trauma": 0.72,
+        "obstetric": 0.55
+      },
+      "acceptRateByTimeSlot": {
+        "00:00-06:00": 0.62,
+        "06:00-12:00": 0.66,
+        "12:00-18:00": 0.58,
+        "18:00-21:00": 0.51,
+        "21:00-24:00": 0.54
+      }
+    },
+    "doorToTreatmentMin": {
+      "stroke": 29,
+      "stemi": 44,
+      "trauma": 24,
+      "obstetric": 32
+    }
+  },
+  {
+    "id": "chembur-multi",
+    "name": "Chembur Multispecialty",
+    "locality": "Chembur Diamond Garden",
+    "lat": 19.0522,
+    "lng": 72.8998,
+    "capabilities": {
+      "ct": true,
+      "mri": true,
+      "cathLab": true,
+      "neurosurgery": true,
+      "nicu": true,
+      "traumaTeam": true,
+      "bloodBank": true,
+      "ventilators": 16
+    },
+    "live": {
+      "icuBeds": 6,
+      "ctSlotFree": true,
+      "neurologistOnCall": true,
+      "updatedAt": "2026-12-20T18:27:00+05:30",
+      "source": "api"
+    },
+    "history": {
+      "acceptRateByCondition": {
+        "stroke": 0.95,
+        "stemi": 0.92,
+        "trauma": 0.89,
+        "obstetric": 0.91
+      },
+      "acceptRateByTimeSlot": {
+        "00:00-06:00": 0.91,
+        "06:00-12:00": 0.93,
+        "12:00-18:00": 0.92,
+        "18:00-21:00": 0.94,
+        "21:00-24:00": 0.92
+      }
+    },
+    "doorToTreatmentMin": {
+      "stroke": 18,
+      "stemi": 26,
+      "trauma": 16,
+      "obstetric": 20
+    }
+  },
+  {
+    "id": "mulund-neuro",
+    "name": "Mulund Heart & Neuro Centre",
+    "locality": "Mulund West",
+    "lat": 19.1726,
+    "lng": 72.9565,
+    "capabilities": {
+      "ct": true,
+      "mri": true,
+      "cathLab": true,
+      "neurosurgery": true,
+      "nicu": false,
+      "traumaTeam": true,
+      "bloodBank": true,
+      "ventilators": 12
+    },
+    "live": {
+      "icuBeds": 5,
+      "ctSlotFree": true,
+      "neurologistOnCall": true,
+      "updatedAt": "2026-12-20T18:24:00+05:30",
+      "source": "status_ping"
+    },
+    "history": {
+      "acceptRateByCondition": {
+        "stroke": 0.86,
+        "stemi": 0.91,
+        "trauma": 0.78,
+        "obstetric": 0.61
+      },
+      "acceptRateByTimeSlot": {
+        "00:00-06:00": 0.82,
+        "06:00-12:00": 0.86,
+        "12:00-18:00": 0.85,
+        "18:00-21:00": 0.84,
+        "21:00-24:00": 0.83
+      }
+    },
+    "doorToTreatmentMin": {
+      "stroke": 21,
+      "stemi": 25,
+      "trauma": 20,
+      "obstetric": 29
+    }
+  },
+  {
+    "id": "sion-general",
+    "name": "Sion General",
+    "locality": "Sion Circle",
+    "lat": 19.0402,
+    "lng": 72.8619,
+    "capabilities": {
+      "ct": true,
+      "mri": true,
+      "cathLab": false,
+      "neurosurgery": true,
+      "nicu": true,
+      "traumaTeam": true,
+      "bloodBank": true,
+      "ventilators": 10
+    },
+    "live": {
+      "icuBeds": 2,
+      "ctSlotFree": true,
+      "neurologistOnCall": false,
+      "updatedAt": "2026-12-20T18:16:00+05:30",
+      "source": "crew_feedback"
+    },
+    "history": {
+      "acceptRateByCondition": {
+        "stroke": 0.68,
+        "stemi": 0.59,
+        "trauma": 0.84,
+        "obstetric": 0.79
+      },
+      "acceptRateByTimeSlot": {
+        "00:00-06:00": 0.71,
+        "06:00-12:00": 0.69,
+        "12:00-18:00": 0.66,
+        "18:00-21:00": 0.62,
+        "21:00-24:00": 0.65
+      }
+    },
+    "doorToTreatmentMin": {
+      "stroke": 26,
+      "stemi": 38,
+      "trauma": 18,
+      "obstetric": 22
+    }
+  },
+  {
+    "id": "parel-tertiary",
+    "name": "Parel Tertiary Care",
+    "locality": "Parel / Lalbaug",
+    "lat": 19.0020,
+    "lng": 72.8425,
+    "capabilities": {
+      "ct": true,
+      "mri": true,
+      "cathLab": true,
+      "neurosurgery": true,
+      "nicu": true,
+      "traumaTeam": true,
+      "bloodBank": true,
+      "ventilators": 24
+    },
+    "live": {
+      "icuBeds": 8,
+      "ctSlotFree": true,
+      "neurologistOnCall": true,
+      "updatedAt": "2026-12-20T18:25:00+05:30",
+      "source": "api"
+    },
+    "history": {
+      "acceptRateByCondition": {
+        "stroke": 0.90,
+        "stemi": 0.93,
+        "trauma": 0.92,
+        "obstetric": 0.88
+      },
+      "acceptRateByTimeSlot": {
+        "00:00-06:00": 0.88,
+        "06:00-12:00": 0.89,
+        "12:00-18:00": 0.87,
+        "18:00-21:00": 0.86,
+        "21:00-24:00": 0.87
+      }
+    },
+    "doorToTreatmentMin": {
+      "stroke": 19,
+      "stemi": 24,
+      "trauma": 15,
+      "obstetric": 19
+    }
+  },
+  {
+    "id": "bandra-medical",
+    "name": "Bandra Medical Centre",
+    "locality": "Bandra West",
+    "lat": 19.0544,
+    "lng": 72.8398,
+    "capabilities": {
+      "ct": true,
+      "mri": true,
+      "cathLab": true,
+      "neurosurgery": false,
+      "nicu": true,
+      "traumaTeam": true,
+      "bloodBank": true,
+      "ventilators": 11
+    },
+    "live": {
+      "icuBeds": 4,
+      "ctSlotFree": true,
+      "neurologistOnCall": false,
+      "updatedAt": "2026-12-20T18:22:00+05:30",
+      "source": "status_ping"
+    },
+    "history": {
+      "acceptRateByCondition": {
+        "stroke": 0.35,
+        "stemi": 0.89,
+        "trauma": 0.81,
+        "obstetric": 0.87
+      },
+      "acceptRateByTimeSlot": {
+        "00:00-06:00": 0.80,
+        "06:00-12:00": 0.84,
+        "12:00-18:00": 0.82,
+        "18:00-21:00": 0.78,
+        "21:00-24:00": 0.81
+      }
+    },
+    "doorToTreatmentMin": {
+      "stroke": 35,
+      "stemi": 27,
+      "trauma": 21,
+      "obstetric": 20
+    }
+  }
+]
